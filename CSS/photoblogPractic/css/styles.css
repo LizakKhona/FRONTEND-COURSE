@@ -1,0 +1,82 @@
+:root {
+        /* --main-menu-item-color: #7D7D7D; kebab case */
+        /* --mainMenuItemColor: #7D7D7D; camel case*/
+        /* main_menu_item_color #7D7D7D;snake case*/
+        /* Colors */
+    --main-menu-item-color: #7d7d7d;
+    --accent-menu-item-color: #03A9F4;
+    --gallery-name-color: #b4ad9e;
+    --primary-gallery-text-color: #626262;
+    --color-menu-link: #fff;
+    /* Fonts */
+    --font-family: "Playfair Display", sans-serif;
+    --second-family: "Ubuntu", sans-serif;
+}
+
+
+body {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 14px;
+    color: var(--primary-gallery-text-color);
+}
+.container {
+    width: 940px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 15px;
+    padding-right: 15px;
+    /* outline: 1px solid red; */
+}
+.header {
+    padding-top: 70px;
+    padding-bottom: 70px;
+    background-color: var(--accent-menu-item-color);
+    background-image: url("../images/tree.webp");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: top;
+}
+.menu {
+    display: flex;
+    column-gap: 100px;
+    justify-content: center;
+}
+.menu-link {
+    color: var(--color-menu-link);
+    font-weight: 700;
+}
+.menu-link:hover::after,
+.menu-link:focus::after {
+    color: var(--accent-menu-item-color);
+    content: "";
+    display: block;
+    width: 100%;
+    height: 4px;
+    background-color: var(--accent-menu-item-color);
+    margin-top: 10px;
+}
+.gallery-list {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 65px;
+    row-gap: 130px;
+}
+.gallery-item {
+    width: 420px;
+}
+.gallery-item-link {
+    display: block;
+    font-family: var(--second-family);
+    font-weight: 300;
+    color: var(--gallery-name-color);
+    margin-top: 62px;
+    margin-bottom: 32px;
+}
+.gallery-item-title {
+    font-size: 30px;
+    font-weight: inherit;
+}
+.gallery-item-text {
+    display: block;
+}

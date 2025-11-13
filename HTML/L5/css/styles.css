@@ -1,0 +1,71 @@
+/* a:link {
+    color: slateblue;
+    font-size: 30px;
+}
+a:active {
+    color: orange;
+    background-color: greenyellow;
+}
+a:visited {
+    color: red;
+} */
+/* .item:nth-child(even) {
+    background-color: lightgrey;
+    text-align: center;
+    color: lightgrey;
+    margin: 0%;
+}
+.item:nth-child(odd) {
+    background-color: black;
+    text-align: center;
+    margin: 0%;
+} */
+/* .item:nth-child(2) {
+    color: rgb(254, 88, 52)
+} */
+/* .item:not(:nth-child(7)) {
+    background-color: deepskyblue;
+} */
+/* .item:nth-child(3n + 1) {
+    background-color: rgb(14, 179, 14);
+}
+.item:nth-child(3n + 2) {
+    background-color: blueviolet;
+}
+.item:nth-child(3n + 3) {
+    background-color: rgb(239, 9, 9);
+} */
+/* .item:nth-child(-n + 4) {
+    color: chocolate;
+} */
+/* p {
+    font-family: Jaro, sans-serif;
+    font-weight: 400;
+    font-size: 50px;
+    line-height: 1.2;
+    /* text-transform: capitalize; */
+    /* text-transform: uppercase; */
+    /* text-transform: lowercase; */
+    /* text-align: center; */
+    /* font-style: italic; */
+    /* color: rgb(51, 4, 203); */
+/* } */ 
+/* p:hover {
+    color: rgb(14, 10, 146);
+} */
+p {
+    font-family: Jaro, sans-serif;
+    font-weight: 400;
+    font-size: 50px;
+    line-height: 1.2;
+    /* text-transform: capitalize; */
+    /* text-transform: uppercase; */
+    /* text-transform: lowercase; */
+    /* text-align: justify; */
+    text-decoration: underline;
+    letter-spacing: 2px;
+    word-spacing: 3px;
+}
+a {
+    text-decoration: none;
+} 

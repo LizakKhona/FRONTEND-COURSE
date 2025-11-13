@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+    <!-- event listener -->
+ <!-- <button type="button" class="js-target-btn">клік</button>
+ <button type="button" class="js-add-listener">добавити слухача подій</button>
+ <button type="button" class="js-remove-listener">прибрати слухача подій</button> -->
+
+
+
+ <!-- <form class="js-register-form" autocomplete="on">
+      <div role="group">
+        <label>
+          Пошта
+          <input type="email" name="email" />
+        </label>
+        <label>
+          Пароль
+          <input name="password" type="password" />
+        </label>
+      </div>
+
+      <br />
+      <div role="group">
+        <b>Варіант підписки:</b>
+        <label>
+          <input type="radio" name="subscription" value="free" />
+          Free
+        </label>
+        <label>
+          <input type="radio" name="subscription" value="basic" />
+          Basic
+        </label>
+        <label>
+          <input type="radio" name="subscription" value="pro" />
+          Pro
+        </label>
+      </div>
+
+      <br />
+      <button type="submit">Зареєструватись</button>
+    </form> -->
+
+    <!-- <form action="">
+        <label>
+      Ім'я
+      <input type="text" class="js-input" />
+    </label>
+
+    <p>
+      <label>
+        <input type="checkbox" class="js-license" />
+        Приймаю ліцензійну угоду
+      </label>
+    </p>
+
+    <button type="submit" disabled class="js-button">
+      Зареєструватись як <span>??????</span>
+    </button>
+    </form> -->
+
+
+
+    <!-- keyboard events -->
+     <!-- <button class="js-clear">clear</button>
+     <p class="js-output"></p> -->
+
+
+
+
+     <!-- mouse events -->
+      <!-- <div class="circle js-circle">
+        <div class="inner-circle"></div>
+      </div> -->
+
+      
+
+      <!-- modal -->
+      <button data-action="open-modal">Відкрити модалку</button>
+
+  
+    <div class="backdrop is-hidden js-backdrop" data-backdrop>
+      <div class="modal">
+        <button class="modal-close-btn" data-action="close-modal">
+          <span>X</span>
+        </button>
+
+        <form autocomplete="on">
+          <div class="modal-form-field">
+            <label for="name" class="modal-form-field-label">Name</label>
+            <div class="input-wrapper">
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Mario Grande"
+                required
+                class="modal-form-field-input"
+              />
+              <svg class="input-icon" width="20" height="20">
+                <use href="./icons/modal.svg#icon-user"></use>
+              </svg>
+            </div>
+          </div>
+
+          <div class="modal-form-field">
+            <label for="email" class="modal-form-field-label">Email</label>
+            <div class="input-wrapper">
+              <input
+                type="email"
+                id="email"
+                name="email"
+                class="modal-form-field-input"
+                required
+              />
+              <svg class="input-icon" width="18" height="18">
+                <use href="./icons/modal.svg#icon-email"></use>
+              </svg>
+            </div>
+          </div>
+
+          <div class="modal-form-field">
+            <label for="password" class="modal-form-field-label"
+              >Password</label
+            >
+            <input
+              type="password"
+              id="password"
+              name="password"
+              required
+              minlength="6"
+              maxlength="8"
+              class="modal-form-field-input"
+            />
+          </div>
+
+    
+          <div class="form-field-check">
+            <input type="checkbox" id="input-check" class="input-check" />
+            <label for="input-check" class="input-check-text"
+              >I agree with <a href="#" class="policy">Confidetial Policy</a>
+            </label>
+          </div>
+
+          <button class="btn">Send</button>
+          <button class="btn" type="reset" disabled>Reset</button>
+        </form>
+      </div>
+    </div>
+
+
+    <!-- <script src="./js/events.js" type="module"></script> -->
+    <script src="./js/events-keys.js" type="module"></script>
+</body>
+</html>

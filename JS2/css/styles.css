@@ -1,4 +1,4 @@
-#parent, 
+/* #parent, 
 #child, 
 #inner-child {
   margin: 16px;
@@ -74,4 +74,23 @@
       .tags__btn--active {
         color: #fff;
         background-color: #3f51b5;
-      }
+      } */
+
+
+.feed {
+  list-style: none;
+}
+/* .feed img {
+  transform: translateX(-50%);
+  opacity: 0;
+  transition: all 500ms;
+} */
+.feed img {
+  /* transform: translateX(-50%); */
+  opacity: 1;
+  transition: all 500ms;
+}
+.feed img.appear {
+  transform: translateX(0) rotate(360deg);
+  opacity: 1;
+}
